@@ -6,8 +6,8 @@
   "volta": "2027-01-06",
   "issue": 3
  },
- "atualizado": "2026-11-29T08:53:52.556Z",
- "tentativa": "2026-11-29T08:53:52.556Z",
+ "atualizado": "2026-11-29T17:58:34.634Z",
+ "tentativa": "2026-11-29T17:58:34.634Z",
  "erro": null,
  "voos": [
   {
@@ -20,34 +20,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "33h 55 min FOR",
-   "brl": 9463,
-   "eur": null
-  },
-  {
-   "saida": "18:35",
-   "chegada": "00:50+2",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 1995,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "22h 25 min FOR",
-   "brl": 9600,
-   "eur": null
-  },
-  {
-   "saida": "18:35",
-   "chegada": "05:50⁺¹",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 855,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "3h 25 min FOR",
-   "brl": 10014,
-   "eur": null
+   "brl": 9753,
+   "eur": 1603
   },
   {
    "saida": "08:50",
@@ -60,20 +34,7 @@
    "paradas": 2,
    "detalhe": "GRU, BPS",
    "brl": 10064,
-   "eur": null
-  },
-  {
-   "saida": "08:50",
-   "chegada": "22:00",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 970,
-   "sai": "LIS",
-   "chega": "SDU",
-   "paradas": 1,
-   "detalhe": "5h GRU",
-   "brl": 10261,
-   "eur": null
+   "eur": 1654
   },
   {
    "saida": "13:50",
@@ -85,8 +46,21 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 35 min GRU",
-   "brl": 10355,
-   "eur": null
+   "brl": 10149,
+   "eur": 1668
+  },
+  {
+   "saida": "08:50",
+   "chegada": "22:00",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 970,
+   "sai": "LIS",
+   "chega": "SDU",
+   "paradas": 1,
+   "detalhe": "5h GRU",
+   "brl": 10249,
+   "eur": 1684
   },
   {
    "saida": "08:50",
@@ -99,20 +73,33 @@
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
    "brl": 10402,
-   "eur": null
+   "eur": 1710
   },
   {
-   "saida": "20:30",
-   "chegada": "09:45+2",
-   "companhia": "Tap Air Portugal / ITA / Azul",
-   "operador": "",
-   "duracao": 2415,
+   "saida": "18:35",
+   "chegada": "13:35⁺¹",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 1320,
    "sai": "LIS",
    "chega": "SDU",
    "paradas": 2,
-   "detalhe": "FCO, GRU",
-   "brl": 10755,
+   "detalhe": "FOR, SSA",
+   "brl": 10515,
    "eur": null
+  },
+  {
+   "saida": "18:35",
+   "chegada": "05:50⁺¹",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 855,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "3h 25 min FOR",
+   "brl": 10557,
+   "eur": 1735
   },
   {
    "saida": "07:00",
@@ -125,7 +112,20 @@
    "paradas": 2,
    "detalhe": "VIE, FCO",
    "brl": 11033,
-   "eur": null
+   "eur": 1813
+  },
+  {
+   "saida": "20:45",
+   "chegada": "18:50⁺¹",
+   "companhia": "Iberia",
+   "operador": "",
+   "duracao": 1505,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "13h 20 min MAD",
+   "brl": 11618,
+   "eur": 1909
   },
   {
    "saida": "08:50",
@@ -138,20 +138,20 @@
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
    "brl": 11682,
-   "eur": null
+   "eur": 1920
   },
   {
-   "saida": "08:20",
-   "chegada": "18:50",
-   "companhia": "Iberia",
+   "saida": "11:55",
+   "chegada": "22:45",
+   "companhia": "Tap Air Portugal",
    "operador": "",
-   "duracao": 810,
+   "duracao": 830,
    "sai": "LIS",
    "chega": "GIG",
    "paradas": 1,
-   "detalhe": "1h 45 min MAD",
-   "brl": 12575,
-   "eur": null
+   "detalhe": "1h 35 min CWB",
+   "brl": null,
+   "eur": 2039
   },
   {
    "saida": "23:20",
@@ -164,7 +164,20 @@
    "paradas": 0,
    "detalhe": "",
    "brl": 13076,
-   "eur": null
+   "eur": 2149
+  },
+  {
+   "saida": "08:20",
+   "chegada": "18:50",
+   "companhia": "Iberia",
+   "operador": "",
+   "duracao": 810,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "1h 45 min MAD",
+   "brl": 13117,
+   "eur": 2156
   }
  ],
  "escolhas": {
@@ -1015,6 +1028,16 @@
    "direto": 13076,
    "razoavelEur": null,
    "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-11-29T17:58:34.634Z",
+   "brl": 9753,
+   "eur": 1603,
+   "direto": 13076,
+   "razoavelEur": 1668,
+   "razoavelCia": "LATAM, 2h 35 min GRU",
+   "diretoEur": 2149,
    "diretoCia": "Tap Air Portugal / Gol, direto"
   }
  ],
