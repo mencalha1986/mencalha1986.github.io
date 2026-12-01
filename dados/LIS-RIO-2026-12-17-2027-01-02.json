@@ -6,8 +6,8 @@
   "volta": "2027-01-02",
   "issue": 1
  },
- "atualizado": "2026-11-30T23:28:09.701Z",
- "tentativa": "2026-11-30T23:28:09.701Z",
+ "atualizado": "2026-12-01T16:14:41.536Z",
+ "tentativa": "2026-12-01T16:14:41.536Z",
  "erro": null,
  "voos": [
   {
@@ -20,8 +20,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "5h GRU",
-   "brl": 11704,
-   "eur": 1931
+   "brl": 11631,
+   "eur": 1926
   },
   {
    "saida": "13:50",
@@ -33,8 +33,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 35 min GRU",
-   "brl": 11811,
-   "eur": 1949
+   "brl": 11763,
+   "eur": 1948
   },
   {
    "saida": "18:35",
@@ -46,8 +46,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 25 min FOR",
-   "brl": 12090,
-   "eur": 1995
+   "brl": 12052,
+   "eur": 1996
   },
   {
    "saida": "08:50",
@@ -59,8 +59,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 12117,
-   "eur": 2000
+   "brl": 12080,
+   "eur": 2001
   },
   {
    "saida": "11:55",
@@ -72,8 +72,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 35 min CWB",
-   "brl": 12356,
-   "eur": 2039
+   "brl": 12315,
+   "eur": 2040
   },
   {
    "saida": "11:45",
@@ -85,8 +85,8 @@
    "chega": "SDU",
    "paradas": 2,
    "detalhe": "FCO, GRU",
-   "brl": 12378,
-   "eur": 2043
+   "brl": 12339,
+   "eur": 2044
   },
   {
    "saida": "06:30",
@@ -98,8 +98,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min MAD",
-   "brl": 12925,
-   "eur": 2133
+   "brl": 12803,
+   "eur": 2121
   },
   {
    "saida": "23:20",
@@ -111,8 +111,8 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 13023,
-   "eur": 2149
+   "brl": 12979,
+   "eur": 2150
   },
   {
    "saida": "08:50",
@@ -124,8 +124,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 13388,
-   "eur": 2209
+   "brl": 13344,
+   "eur": 2210
   },
   {
    "saida": "08:20",
@@ -137,7 +137,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 14664,
+   "brl": 14614,
    "eur": 2420
   }
  ],
@@ -969,6 +969,16 @@
    "razoavelEur": 1931,
    "razoavelCia": "LATAM, 5h GRU",
    "diretoEur": 2149,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-01T16:14:41.536Z",
+   "brl": 11631,
+   "eur": 1926,
+   "direto": 12979,
+   "razoavelEur": 1926,
+   "razoavelCia": "LATAM, 5h GRU",
+   "diretoEur": 2150,
    "diretoCia": "Tap Air Portugal / Gol, direto"
   }
  ],
