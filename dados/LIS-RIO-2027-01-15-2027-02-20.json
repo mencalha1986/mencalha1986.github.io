@@ -6,8 +6,8 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-05T18:08:12.483Z",
- "tentativa": "2026-12-05T18:08:12.483Z",
+ "atualizado": "2026-12-06T00:12:55.331Z",
+ "tentativa": "2026-12-06T00:12:55.331Z",
  "erro": null,
  "voos": [
   {
@@ -21,7 +21,7 @@
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
    "brl": 5822,
-   "eur": 943
+   "eur": null
   },
   {
    "saida": "14:35",
@@ -34,7 +34,7 @@
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
    "brl": 5822,
-   "eur": 943
+   "eur": null
   },
   {
    "saida": "14:35",
@@ -47,7 +47,7 @@
    "paradas": 1,
    "detalhe": "1h 55 min GRU",
    "brl": 6013,
-   "eur": 974
+   "eur": null
   },
   {
    "saida": "08:50",
@@ -60,7 +60,7 @@
    "paradas": 1,
    "detalhe": "5h GRU",
    "brl": 6040,
-   "eur": 979
+   "eur": null
   },
   {
    "saida": "08:50",
@@ -73,7 +73,7 @@
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
    "brl": 6069,
-   "eur": 983
+   "eur": null
   },
   {
    "saida": "08:50",
@@ -86,7 +86,7 @@
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
    "brl": 6322,
-   "eur": 1024
+   "eur": null
   },
   {
    "saida": "09:20",
@@ -99,7 +99,7 @@
    "paradas": 1,
    "detalhe": "2h 25 min VCP",
    "brl": 7056,
-   "eur": 1143
+   "eur": null
   },
   {
    "saida": "08:20",
@@ -112,7 +112,7 @@
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
    "brl": 7260,
-   "eur": 1176
+   "eur": null
   },
   {
    "saida": "13:00",
@@ -125,7 +125,7 @@
    "paradas": 0,
    "detalhe": "",
    "brl": 8107,
-   "eur": 1313
+   "eur": null
   },
   {
    "saida": "23:20",
@@ -138,7 +138,7 @@
    "paradas": 0,
    "detalhe": "",
    "brl": 9342,
-   "eur": 1513
+   "eur": null
   }
  ],
  "escolhas": {
@@ -681,6 +681,24 @@
    "razoavelEur": 943,
    "razoavelCia": "LATAM, Mudança de aeroporto",
    "diretoEur": 1313,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-06T00:12:47.876Z",
+   "brl": 5822,
+   "eur": null,
+   "direto": 8107,
+   "razoavelEur": null,
+   "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-06T00:12:55.331Z",
+   "brl": 5822,
+   "eur": null,
+   "direto": 8107,
+   "razoavelEur": null,
+   "diretoEur": null,
    "diretoCia": "Tap Air Portugal / Gol, direto"
   }
  ],
