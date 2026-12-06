@@ -6,9 +6,9 @@
   "volta": "2027-01-06",
   "issue": 3
  },
- "atualizado": "2026-12-06T00:13:02.947Z",
- "tentativa": "2026-12-06T07:45:06.831Z",
- "erro": "Nenhum voo encontrado. Página: Pular para o conteúdo principal Feedback de acessibilidade Explorar Voos Hotéis Aluguel por temporada Mudar a aparência Fazer login Carregando resultados Pesqui",
+ "atualizado": "2026-12-06T17:16:14.304Z",
+ "tentativa": "2026-12-06T17:16:14.304Z",
+ "erro": null,
  "voos": [
   {
    "saida": "18:35",
@@ -20,21 +20,21 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "33h 55 min FOR",
-   "brl": 10850,
+   "brl": 10851,
    "eur": 1758
   },
   {
-   "saida": "13:50",
-   "chegada": "07:45⁺¹",
+   "saida": "18:35",
+   "chegada": "13:40⁺¹",
    "companhia": "LATAM",
    "operador": "Latam Airlines Brasil",
-   "duracao": 1255,
+   "duracao": 1325,
    "sai": "LIS",
    "chega": "SDU",
    "paradas": 2,
-   "detalhe": "GRU, BPS",
-   "brl": 10892,
-   "eur": 1764
+   "detalhe": "FOR, SSA",
+   "brl": 10917,
+   "eur": 1768
   },
   {
    "saida": "18:35",
@@ -46,21 +46,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 25 min FOR",
-   "brl": 11093,
+   "brl": 11094,
    "eur": 1797
-  },
-  {
-   "saida": "08:50",
-   "chegada": "22:00",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 970,
-   "sai": "LIS",
-   "chega": "SDU",
-   "paradas": 1,
-   "detalhe": "5h GRU",
-   "brl": 11355,
-   "eur": 1839
   },
   {
    "saida": "08:50",
@@ -72,8 +59,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 11381,
-   "eur": 1844
+   "brl": 11382,
+   "eur": null
   },
   {
    "saida": "08:50",
@@ -85,21 +72,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 11464,
+   "brl": 11465,
    "eur": 1857
-  },
-  {
-   "saida": "06:30",
-   "chegada": "00:50⁺¹",
-   "companhia": "Iberia / LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 1280,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 2,
-   "detalhe": "MAD, FOR",
-   "brl": 11804,
-   "eur": 1912
   },
   {
    "saida": "13:50",
@@ -111,7 +85,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 35 min GRU",
-   "brl": 11896,
+   "brl": 11897,
    "eur": 1927
   },
   {
@@ -124,7 +98,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min MAD",
-   "brl": 11941,
+   "brl": 11943,
    "eur": 1934
   },
   {
@@ -137,7 +111,7 @@
    "chega": "SDU",
    "paradas": 2,
    "detalhe": "FCO, GRU",
-   "brl": 11998,
+   "brl": 11999,
    "eur": 1944
   },
   {
@@ -150,27 +124,53 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 12764,
+   "brl": 12765,
+   "eur": 2068
+  },
+  {
+   "saida": "11:55",
+   "chegada": "22:45",
+   "companhia": "Tap Air Portugal",
+   "operador": "",
+   "duracao": 830,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "1h 35 min CWB",
+   "brl": 12765,
    "eur": 2068
   },
   {
    "saida": "08:20",
    "chegada": "18:50",
-   "companhia": "Iberia / LATAM",
+   "companhia": "Iberia",
    "operador": "",
    "duracao": 810,
    "sai": "LIS",
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 12898,
+   "brl": 12900,
    "eur": 2089
+  },
+  {
+   "saida": "09:20",
+   "chegada": "20:10",
+   "companhia": "Azul / Tap Air Portugal",
+   "operador": "EUROATLANTIC Airways",
+   "duracao": 830,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "2h 25 min VCP",
+   "brl": null,
+   "eur": 2418
   }
  ],
  "escolhas": {
   "barato": 0,
   "rapido": 2,
-  "direto": 10
+  "direto": 8
  },
  "historico": [
   {
@@ -1109,6 +1109,16 @@
    "brl": 10850,
    "eur": 1758,
    "direto": 12764,
+   "razoavelEur": 1797,
+   "razoavelCia": "LATAM, 3h 25 min FOR",
+   "diretoEur": 2068,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-06T17:16:14.304Z",
+   "brl": 10851,
+   "eur": 1758,
+   "direto": 12765,
    "razoavelEur": 1797,
    "razoavelCia": "LATAM, 3h 25 min FOR",
    "diretoEur": 2068,
