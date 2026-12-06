@@ -6,8 +6,8 @@
   "volta": "2027-01-06",
   "issue": 3
  },
- "atualizado": "2026-12-06T17:16:14.304Z",
- "tentativa": "2026-12-06T17:16:14.304Z",
+ "atualizado": "2026-12-06T23:26:28.177Z",
+ "tentativa": "2026-12-06T23:26:28.177Z",
  "erro": null,
  "voos": [
   {
@@ -20,7 +20,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "33h 55 min FOR",
-   "brl": 10851,
+   "brl": 10846,
    "eur": 1758
   },
   {
@@ -33,7 +33,7 @@
    "chega": "SDU",
    "paradas": 2,
    "detalhe": "FOR, SSA",
-   "brl": 10917,
+   "brl": 10912,
    "eur": 1768
   },
   {
@@ -46,7 +46,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 25 min FOR",
-   "brl": 11094,
+   "brl": 11089,
    "eur": 1797
   },
   {
@@ -59,7 +59,7 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 11382,
+   "brl": 11377,
    "eur": null
   },
   {
@@ -72,7 +72,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 11465,
+   "brl": 11460,
    "eur": 1857
   },
   {
@@ -85,7 +85,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 35 min GRU",
-   "brl": 11897,
+   "brl": 11892,
    "eur": 1927
   },
   {
@@ -98,7 +98,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min MAD",
-   "brl": 11943,
+   "brl": 11937,
    "eur": 1934
   },
   {
@@ -111,8 +111,8 @@
    "chega": "SDU",
    "paradas": 2,
    "detalhe": "FCO, GRU",
-   "brl": 11999,
-   "eur": 1944
+   "brl": 12697,
+   "eur": 2058
   },
   {
    "saida": "23:20",
@@ -124,7 +124,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 12765,
+   "brl": 12759,
    "eur": 2068
   },
   {
@@ -137,7 +137,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 35 min CWB",
-   "brl": 12765,
+   "brl": 12759,
    "eur": 2068
   },
   {
@@ -150,7 +150,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 12900,
+   "brl": 12894,
    "eur": 2089
   },
   {
@@ -1119,6 +1119,16 @@
    "brl": 10851,
    "eur": 1758,
    "direto": 12765,
+   "razoavelEur": 1797,
+   "razoavelCia": "LATAM, 3h 25 min FOR",
+   "diretoEur": 2068,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-06T23:26:28.177Z",
+   "brl": 10846,
+   "eur": 1758,
+   "direto": 12759,
    "razoavelEur": 1797,
    "razoavelCia": "LATAM, 3h 25 min FOR",
    "diretoEur": 2068,
