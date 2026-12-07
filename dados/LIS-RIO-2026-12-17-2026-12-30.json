@@ -6,8 +6,8 @@
   "volta": "2026-12-30",
   "issue": 2
  },
- "atualizado": "2026-12-07T08:29:15.214Z",
- "tentativa": "2026-12-07T08:29:15.214Z",
+ "atualizado": "2026-12-07T22:59:13.805Z",
+ "tentativa": "2026-12-07T22:59:13.805Z",
  "erro": null,
  "voos": [
   {
@@ -20,8 +20,47 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min CDG",
-   "brl": 8054,
-   "eur": null
+   "brl": 8908,
+   "eur": 1440
+  },
+  {
+   "saida": "08:50",
+   "chegada": "21:25",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 935,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "4h 20 min GRU",
+   "brl": 9050,
+   "eur": 1463
+  },
+  {
+   "saida": "13:50",
+   "chegada": "07:40⁺¹",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 1250,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "9h 35 min GRU",
+   "brl": 9050,
+   "eur": 1463
+  },
+  {
+   "saida": "20:30",
+   "chegada": "09:45+2",
+   "companhia": "Tap Air Portugal / ITA / Azul",
+   "operador": "",
+   "duracao": 2415,
+   "sai": "LIS",
+   "chega": "SDU",
+   "paradas": 2,
+   "detalhe": "FCO, GRU",
+   "brl": 9085,
+   "eur": 1469
   },
   {
    "saida": "18:35",
@@ -33,33 +72,33 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 25 min FOR",
-   "brl": 9142,
-   "eur": null
-  },
-  {
-   "saida": "05:00",
-   "chegada": "18:40",
-   "companhia": "KLM",
-   "operador": "",
-   "duracao": 1000,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "1h 40 min AMS",
-   "brl": 9259,
-   "eur": null
+   "brl": 9149,
+   "eur": 1479
   },
   {
    "saida": "13:50",
-   "chegada": "07:35+2",
+   "chegada": "00:45⁺¹",
    "companhia": "LATAM",
    "operador": "Latam Airlines Brasil",
-   "duracao": 2685,
+   "duracao": 835,
    "sai": "LIS",
-   "chega": "SDU",
-   "paradas": 2,
-   "detalhe": "GRU, BPS",
-   "brl": 9412,
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "2h 35 min GRU",
+   "brl": 9558,
+   "eur": 1545
+  },
+  {
+   "saida": "06:30",
+   "chegada": "18:50",
+   "companhia": "Iberia / LATAM",
+   "operador": "",
+   "duracao": 920,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "3h 35 min MAD",
+   "brl": 9603,
    "eur": null
   },
   {
@@ -72,8 +111,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 35 min CWB",
-   "brl": 9668,
-   "eur": null
+   "brl": 9676,
+   "eur": 1564
   },
   {
    "saida": "17:00",
@@ -85,21 +124,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 45 min FOR",
-   "brl": 9859,
-   "eur": null
-  },
-  {
-   "saida": "13:50",
-   "chegada": "00:45⁺¹",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 835,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "2h 35 min GRU",
-   "brl": 10144,
-   "eur": null
+   "brl": null,
+   "eur": 1595
   },
   {
    "saida": "23:20",
@@ -111,8 +137,8 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 10410,
-   "eur": null
+   "brl": 10418,
+   "eur": 1684
   },
   {
    "saida": "08:20",
@@ -124,27 +150,14 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 10451,
-   "eur": null
-  },
-  {
-   "saida": "09:20",
-   "chegada": "20:10",
-   "companhia": "Azul / Tap Air Portugal",
-   "operador": "EUROATLANTIC Airways",
-   "duracao": 830,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "2h 25 min VCP",
-   "brl": 11145,
-   "eur": null
+   "brl": 10562,
+   "eur": 1707
   }
  ],
  "escolhas": {
   "barato": 0,
-  "rapido": 1,
-  "direto": 7
+  "rapido": 4,
+  "direto": 9
  },
  "historico": [
   {
@@ -1034,6 +1047,16 @@
    "direto": 10410,
    "razoavelEur": null,
    "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-07T22:59:13.805Z",
+   "brl": 8908,
+   "eur": 1440,
+   "direto": 10418,
+   "razoavelEur": 1440,
+   "razoavelCia": "Air France, 1h 45 min CDG",
+   "diretoEur": 1684,
    "diretoCia": "Tap Air Portugal / Gol, direto"
   }
  ],
