@@ -6,9 +6,9 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-11T03:36:00.008Z",
- "tentativa": "2026-12-11T03:36:00.008Z",
- "erro": null,
+ "atualizado": "2026-12-11T21:00:11.916Z",
+ "tentativa": "2026-12-11T21:00:19.169Z",
+ "erro": "Nenhum voo encontrado.",
  "voos": [
   {
    "saida": "14:35",
@@ -20,20 +20,7 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 5616,
-   "eur": null
-  },
-  {
-   "saida": "08:50",
-   "chegada": "21:10",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 920,
-   "sai": "LIS",
-   "chega": "SDU",
-   "paradas": 1,
-   "detalhe": "Mudança de aeroporto",
-   "brl": 5865,
+   "brl": 5597,
    "eur": null
   },
   {
@@ -46,7 +33,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 6058,
+   "brl": 6037,
    "eur": null
   },
   {
@@ -59,7 +46,20 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 55 min GRU",
-   "brl": 6058,
+   "brl": 6037,
+   "eur": null
+  },
+  {
+   "saida": "08:50",
+   "chegada": "21:10",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 920,
+   "sai": "LIS",
+   "chega": "SDU",
+   "paradas": 1,
+   "detalhe": "Mudança de aeroporto",
+   "brl": 6093,
    "eur": null
   },
   {
@@ -72,7 +72,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min MAD",
-   "brl": 7042,
+   "brl": 7018,
    "eur": null
   },
   {
@@ -85,7 +85,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 25 min VCP",
-   "brl": 7112,
+   "brl": 7088,
    "eur": null
   },
   {
@@ -98,7 +98,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 30 min OPO",
-   "brl": 7529,
+   "brl": 7503,
    "eur": null
   },
   {
@@ -111,7 +111,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 8308,
+   "brl": 8280,
    "eur": null
   },
   {
@@ -124,13 +124,13 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 9242,
+   "brl": 9954,
    "eur": null
   }
  ],
  "escolhas": {
   "barato": 0,
-  "rapido": 3,
+  "rapido": 2,
   "direto": 7
  },
  "historico": [
@@ -791,6 +791,15 @@
    "brl": 5616,
    "eur": null,
    "direto": 8308,
+   "razoavelEur": null,
+   "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-11T21:00:11.916Z",
+   "brl": 5597,
+   "eur": null,
+   "direto": 8280,
    "razoavelEur": null,
    "diretoEur": null,
    "diretoCia": "Tap Air Portugal / Gol, direto"
