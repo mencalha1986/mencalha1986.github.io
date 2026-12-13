@@ -6,9 +6,9 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-11T21:00:11.916Z",
- "tentativa": "2026-12-12T11:16:16.691Z",
- "erro": "Nenhum voo encontrado. Página:  Sobre esta página Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está env",
+ "atualizado": "2026-12-13T03:00:05.560Z",
+ "tentativa": "2026-12-13T03:00:05.560Z",
+ "erro": null,
  "voos": [
   {
    "saida": "14:35",
@@ -20,8 +20,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 5597,
-   "eur": null
+   "brl": 5591,
+   "eur": 903
   },
   {
    "saida": "08:50",
@@ -33,8 +33,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 6037,
-   "eur": null
+   "brl": 6032,
+   "eur": 974
   },
   {
    "saida": "14:35",
@@ -46,8 +46,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 55 min GRU",
-   "brl": 6037,
-   "eur": null
+   "brl": 6032,
+   "eur": 974
   },
   {
    "saida": "08:50",
@@ -59,8 +59,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 6093,
-   "eur": null
+   "brl": 6087,
+   "eur": 983
   },
   {
    "saida": "06:30",
@@ -72,8 +72,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min MAD",
-   "brl": 7018,
-   "eur": null
+   "brl": 7012,
+   "eur": 1132
   },
   {
    "saida": "09:20",
@@ -85,8 +85,21 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "2h 25 min VCP",
-   "brl": 7088,
-   "eur": null
+   "brl": 7082,
+   "eur": 1143
+  },
+  {
+   "saida": "12:10",
+   "chegada": "00:25⁺¹",
+   "companhia": "Azul",
+   "operador": "",
+   "duracao": 915,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "3h 35 min VCP",
+   "brl": 7082,
+   "eur": 1143
   },
   {
    "saida": "10:00",
@@ -98,8 +111,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 30 min OPO",
-   "brl": 7503,
-   "eur": null
+   "brl": null,
+   "eur": 1250
   },
   {
    "saida": "13:00",
@@ -111,8 +124,8 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 8280,
-   "eur": null
+   "brl": 7963,
+   "eur": 1285
   },
   {
    "saida": "23:20",
@@ -124,14 +137,14 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 9954,
-   "eur": null
+   "brl": 9946,
+   "eur": 1605
   }
  ],
  "escolhas": {
   "barato": 0,
   "rapido": 2,
-  "direto": 7
+  "direto": 8
  },
  "historico": [
   {
@@ -802,6 +815,26 @@
    "direto": 8280,
    "razoavelEur": null,
    "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-13T02:59:58.412Z",
+   "brl": 5591,
+   "eur": 903,
+   "direto": 7963,
+   "razoavelEur": 974,
+   "razoavelCia": "LATAM, 4h 20 min GRU",
+   "diretoEur": 1285,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-13T03:00:05.560Z",
+   "brl": 5591,
+   "eur": 903,
+   "direto": 7963,
+   "razoavelEur": 974,
+   "razoavelCia": "LATAM, 4h 20 min GRU",
+   "diretoEur": 1285,
    "diretoCia": "Tap Air Portugal / Gol, direto"
   }
  ],
