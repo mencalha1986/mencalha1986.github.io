@@ -6,9 +6,9 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-13T03:00:05.560Z",
- "tentativa": "2026-12-14T08:00:28.774Z",
- "erro": "Nenhum voo encontrado. Página: Pular para o conteúdo principal Feedback de acessibilidade Explorar Voos Hotéis Aluguel por temporada Mudar a aparência Fazer login Carregando resultados Pesqui",
+ "atualizado": "2026-12-15T05:18:24.717Z",
+ "tentativa": "2026-12-15T05:18:24.717Z",
+ "erro": null,
  "voos": [
   {
    "saida": "14:35",
@@ -20,8 +20,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 5591,
-   "eur": 903
+   "brl": 5838,
+   "eur": 943
   },
   {
    "saida": "08:50",
@@ -33,7 +33,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 6032,
+   "brl": 6030,
    "eur": 974
   },
   {
@@ -46,7 +46,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 55 min GRU",
-   "brl": 6032,
+   "brl": 6030,
    "eur": 974
   },
   {
@@ -59,34 +59,8 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 6087,
+   "brl": 6086,
    "eur": 983
-  },
-  {
-   "saida": "06:30",
-   "chegada": "18:50",
-   "companhia": "Iberia",
-   "operador": "",
-   "duracao": 920,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "3h 35 min MAD",
-   "brl": 7012,
-   "eur": 1132
-  },
-  {
-   "saida": "09:20",
-   "chegada": "20:10",
-   "companhia": "Azul / Tap Air Portugal",
-   "operador": "EUROATLANTIC Airways",
-   "duracao": 830,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "2h 25 min VCP",
-   "brl": 7082,
-   "eur": 1143
   },
   {
    "saida": "12:10",
@@ -98,8 +72,34 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min VCP",
-   "brl": 7082,
-   "eur": 1143
+   "brl": 7109,
+   "eur": 1148
+  },
+  {
+   "saida": "08:20",
+   "chegada": "18:50",
+   "companhia": "Iberia / LATAM",
+   "operador": "",
+   "duracao": 810,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "1h 45 min MAD",
+   "brl": 7283,
+   "eur": 1176
+  },
+  {
+   "saida": "09:20",
+   "chegada": "20:10",
+   "companhia": "Azul / Tap Air Portugal",
+   "operador": "EUROATLANTIC Airways",
+   "duracao": 830,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "2h 25 min VCP",
+   "brl": 7333,
+   "eur": 1184
   },
   {
    "saida": "10:00",
@@ -111,8 +111,8 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 30 min OPO",
-   "brl": null,
-   "eur": 1250
+   "brl": 7495,
+   "eur": 1210
   },
   {
    "saida": "13:00",
@@ -124,7 +124,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 7963,
+   "brl": 7961,
    "eur": 1285
   },
   {
@@ -137,7 +137,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 9946,
+   "brl": 9943,
    "eur": 1605
   }
  ],
@@ -832,6 +832,25 @@
    "brl": 5591,
    "eur": 903,
    "direto": 7963,
+   "razoavelEur": 974,
+   "razoavelCia": "LATAM, 4h 20 min GRU",
+   "diretoEur": 1285,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-15T05:18:17.466Z",
+   "brl": 5838,
+   "eur": null,
+   "direto": 7961,
+   "razoavelEur": null,
+   "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-15T05:18:24.717Z",
+   "brl": 5838,
+   "eur": 943,
+   "direto": 7961,
    "razoavelEur": 974,
    "razoavelCia": "LATAM, 4h 20 min GRU",
    "diretoEur": 1285,
