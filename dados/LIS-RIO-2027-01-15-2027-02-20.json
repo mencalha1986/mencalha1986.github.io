@@ -6,21 +6,21 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-16T12:32:12.738Z",
- "tentativa": "2026-12-16T12:32:12.738Z",
+ "atualizado": "2026-12-16T21:49:39.499Z",
+ "tentativa": "2026-12-16T21:49:39.499Z",
  "erro": null,
  "voos": [
   {
-   "saida": "14:35",
-   "chegada": "09:00⁺¹",
+   "saida": "08:50",
+   "chegada": "21:10",
    "companhia": "LATAM",
    "operador": "Latam Airlines Brasil",
-   "duracao": 1285,
+   "duracao": 920,
    "sai": "LIS",
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 5844,
+   "brl": 6044,
    "eur": null
   },
   {
@@ -33,33 +33,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 6037,
-   "eur": null
-  },
-  {
-   "saida": "08:50",
-   "chegada": "21:10",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 920,
-   "sai": "LIS",
-   "chega": "SDU",
-   "paradas": 1,
-   "detalhe": "Mudança de aeroporto",
-   "brl": 6092,
-   "eur": null
-  },
-  {
-   "saida": "14:35",
-   "chegada": "00:45⁺¹",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 790,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "1h 55 min GRU",
-   "brl": 6347,
+   "brl": 6242,
    "eur": null
   },
   {
@@ -72,20 +46,20 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 35 min VCP",
-   "brl": 6679,
+   "brl": 6627,
    "eur": null
   },
   {
-   "saida": "09:20",
-   "chegada": "20:10",
-   "companhia": "Azul / Tap Air Portugal",
-   "operador": "EUROATLANTIC Airways",
-   "duracao": 830,
+   "saida": "14:35",
+   "chegada": "00:45⁺¹",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 790,
    "sai": "LIS",
    "chega": "GIG",
    "paradas": 1,
-   "detalhe": "2h 25 min VCP",
-   "brl": 7087,
+   "detalhe": "1h 55 min GRU",
+   "brl": 7226,
    "eur": null
   },
   {
@@ -98,7 +72,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 30 min OPO",
-   "brl": 7286,
+   "brl": 7229,
    "eur": null
   },
   {
@@ -111,7 +85,20 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 7291,
+   "brl": 7234,
+   "eur": null
+  },
+  {
+   "saida": "09:20",
+   "chegada": "20:10",
+   "companhia": "Azul / Tap Air Portugal",
+   "operador": "EUROATLANTIC Airways",
+   "duracao": 830,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "2h 25 min VCP",
+   "brl": 7500,
    "eur": null
   },
   {
@@ -124,7 +111,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 7969,
+   "brl": 7907,
    "eur": null
   },
   {
@@ -137,14 +124,14 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 9954,
+   "brl": 9876,
    "eur": null
   }
  ],
  "escolhas": {
   "barato": 0,
-  "rapido": 1,
-  "direto": 8
+  "rapido": 2,
+  "direto": 7
  },
  "historico": [
   {
@@ -861,6 +848,15 @@
    "brl": 5844,
    "eur": null,
    "direto": 7969,
+   "razoavelEur": null,
+   "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-16T21:49:39.499Z",
+   "brl": 6044,
+   "eur": null,
+   "direto": 7907,
    "razoavelEur": null,
    "diretoEur": null,
    "diretoCia": "Tap Air Portugal / Gol, direto"
