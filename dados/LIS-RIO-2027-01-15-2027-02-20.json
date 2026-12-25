@@ -6,8 +6,8 @@
   "volta": "2027-02-20",
   "issue": 4
  },
- "atualizado": "2026-12-22T01:35:35.315Z",
- "tentativa": "2026-12-24T23:33:31.654Z",
+ "atualizado": "2026-12-25T06:20:47.889Z",
+ "tentativa": "2026-12-25T06:21:38.621Z",
  "erro": "Nenhum voo encontrado. Página: Pular para o conteúdo principal Feedback de acessibilidade Explorar Voos Hotéis Aluguel por temporada Mudar a aparência Fazer login Voos Ida e volta 1 Econômica",
  "voos": [
   {
@@ -20,7 +20,20 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 5933,
+   "brl": 6347,
+   "eur": null
+  },
+  {
+   "saida": "08:50",
+   "chegada": "22:00",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 970,
+   "sai": "LIS",
+   "chega": "SDU",
+   "paradas": 1,
+   "detalhe": "5h GRU",
+   "brl": 6579,
    "eur": null
   },
   {
@@ -33,20 +46,20 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "4h 20 min GRU",
-   "brl": 6125,
+   "brl": 6655,
    "eur": null
   },
   {
-   "saida": "14:35",
-   "chegada": "09:25⁺¹",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 1310,
+   "saida": "06:30",
+   "chegada": "18:50",
+   "companhia": "Iberia",
+   "operador": "",
+   "duracao": 920,
    "sai": "LIS",
-   "chega": "SDU",
+   "chega": "GIG",
    "paradas": 1,
-   "detalhe": "10h 30 min GRU",
-   "brl": 6206,
+   "detalhe": "3h 35 min MAD",
+   "brl": 6848,
    "eur": null
   },
   {
@@ -59,33 +72,20 @@
    "chega": "SDU",
    "paradas": 1,
    "detalhe": "Mudança de aeroporto",
-   "brl": 6554,
+   "brl": 6867,
    "eur": null
   },
   {
-   "saida": "14:35",
-   "chegada": "00:45⁺¹",
-   "companhia": "LATAM",
-   "operador": "Latam Airlines Brasil",
-   "duracao": 790,
-   "sai": "LIS",
-   "chega": "GIG",
-   "paradas": 1,
-   "detalhe": "1h 55 min GRU",
-   "brl": 6747,
-   "eur": null
-  },
-  {
-   "saida": "12:10",
-   "chegada": "00:25⁺¹",
-   "companhia": "Azul",
+   "saida": "09:20",
+   "chegada": "20:10",
+   "companhia": "Azul / Tap Air Portugal",
    "operador": "EUROATLANTIC Airways",
-   "duracao": 915,
+   "duracao": 830,
    "sai": "LIS",
    "chega": "GIG",
    "paradas": 1,
-   "detalhe": "3h 35 min VCP",
-   "brl": 6900,
+   "detalhe": "2h 25 min VCP",
+   "brl": 6945,
    "eur": null
   },
   {
@@ -98,7 +98,7 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "1h 45 min MAD",
-   "brl": 7097,
+   "brl": 7114,
    "eur": null
   },
   {
@@ -111,7 +111,20 @@
    "chega": "GIG",
    "paradas": 1,
    "detalhe": "3h 30 min OPO",
-   "brl": 7501,
+   "brl": 7519,
+   "eur": null
+  },
+  {
+   "saida": "14:35",
+   "chegada": "00:45⁺¹",
+   "companhia": "LATAM",
+   "operador": "Latam Airlines Brasil",
+   "duracao": 790,
+   "sai": "LIS",
+   "chega": "GIG",
+   "paradas": 1,
+   "detalhe": "1h 55 min GRU",
+   "brl": 7865,
    "eur": null
   },
   {
@@ -124,7 +137,7 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 8890,
+   "brl": 8912,
    "eur": null
   },
   {
@@ -137,14 +150,14 @@
    "chega": "GIG",
    "paradas": 0,
    "detalhe": "",
-   "brl": 9373,
+   "brl": 9396,
    "eur": null
   }
  ],
  "escolhas": {
   "barato": 0,
-  "rapido": 1,
-  "direto": 8
+  "rapido": 2,
+  "direto": 9
  },
  "historico": [
   {
@@ -879,6 +892,15 @@
    "brl": 5933,
    "eur": null,
    "direto": 8890,
+   "razoavelEur": null,
+   "diretoEur": null,
+   "diretoCia": "Tap Air Portugal / Gol, direto"
+  },
+  {
+   "quando": "2026-12-25T06:20:47.889Z",
+   "brl": 6347,
+   "eur": null,
+   "direto": 8912,
    "razoavelEur": null,
    "diretoEur": null,
    "diretoCia": "Tap Air Portugal / Gol, direto"
