@@ -6,12 +6,12 @@
   "destino": "RIO",
   "ida": "2027-01-15",
   "volta": "2027-02-20",
-  "atualizado": "2026-12-25T06:20:47.889Z",
-  "erro": "Nenhum voo encontrado. Página: Pular para o conteúdo principal Feedback de acessibilidade Explorar Voos Hotéis Aluguel por temporada Mudar a aparência Fazer login Voos Ida e volta 1 Econômica",
-  "brl": 6347,
+  "atualizado": "2027-01-01T08:30:52.134Z",
+  "erro": null,
+  "brl": 6326,
   "eur": null,
-  "direto": 8912,
-  "variacao": 414,
+  "direto": 7659,
+  "variacao": -21,
   "minimo": 5289
  },
  {
@@ -21,12 +21,12 @@
   "destino": "RIO",
   "ida": "2027-01-15",
   "volta": "2027-02-20",
-  "atualizado": "2026-12-25T06:20:47.889Z",
+  "atualizado": "2027-01-01T08:30:52.134Z",
   "erro": "Nenhum voo encontrado. Página: Pular para o conteúdo principal Feedback de acessibilidade Explorar Voos Hotéis Aluguel por temporada Mudar a aparência Fazer login Voos Ida e volta 1 Econômica",
-  "brl": 6347,
+  "brl": 6326,
   "eur": null,
-  "direto": 8912,
-  "variacao": 414,
+  "direto": 7659,
+  "variacao": -21,
   "minimo": 5289
  }
 ]
